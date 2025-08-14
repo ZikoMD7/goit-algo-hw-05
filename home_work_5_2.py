@@ -17,7 +17,7 @@ def sum_profit(text,func):
 
 
 # Приклад використання
-text = "Дохід: 1000.01, бонус: 27.45, премія: 324 і ще 500"
+text = "Дохід: 1000.01, бонус: 27.45, премія: 324 і ще 500 "
 
 total_income = sum_profit(text, generator_numbers)
 print(f"Загальний дохід: {total_income}")
